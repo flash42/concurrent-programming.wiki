@@ -1,0 +1,1 @@
+[Difference between method and function (e.g. return semantics)](https://stackoverflow.com/questions/2529184/difference-between-method-and-function-in-scala)
