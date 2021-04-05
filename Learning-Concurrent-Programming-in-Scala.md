@@ -1,0 +1,1 @@
+The book focuses on teaching the basics of modern concurrent programming for the sequential programmer
