@@ -1,0 +1,1 @@
+Learning concurrent programming mostly with the utilization of scala programming language and related tools
