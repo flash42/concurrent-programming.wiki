@@ -1,0 +1,1 @@
+Book on designing data structures from the functional programmer's lens
